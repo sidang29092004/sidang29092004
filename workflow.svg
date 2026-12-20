@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Connector Pipes -->
+  <line x1="276" y1="78" x2="324" y2="78" stroke="#334155" stroke-width="2" stroke-dasharray="6 4">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+  <line x1="576" y1="78" x2="624" y2="78" stroke="#334155" stroke-width="2" stroke-dasharray="6 4">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+  <line x1="876" y1="78" x2="924" y2="78" stroke="#334155" stroke-width="2" stroke-dasharray="6 4">
+    <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Animated Flowing Data Packets -->
+  <circle cx="276" cy="78" r="4.5" fill="#38BDF8">
+    <animate attributeName="cx" values="274;326" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="576" cy="78" r="4.5" fill="#818CF8">
+    <animate attributeName="cx" values="574;626" dur="1.6s" begin="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.6s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="876" cy="78" r="4.5" fill="#34D399">
+    <animate attributeName="cx" values="874;926" dur="1.6s" begin="1.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="1.6s" begin="1.0s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 1 -->
+  <rect x="20" y="18" width="256" height="120" rx="14" fill="url(#cardBg)" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.45">
+    <animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3.2s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="42" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="0.8">01 • FRONTEND &amp; 3D UI</text>
+  <text x="42" y="76" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Responsive Interfaces</text>
+  <text x="42" y="101" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#94A3B8">React • Next.js • Angular</text>
+  <text x="42" y="121" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#64748B">Tailwind CSS • Three.js</text>
+
+  <!-- Stage 2 -->
+  <rect x="320" y="18" width="256" height="120" rx="14" fill="url(#cardBg)" stroke="#818CF8" stroke-width="1.5" stroke-opacity="0.45">
+    <animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3.2s" begin="0.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="342" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="0.8">02 • BACKEND &amp; REST API</text>
+  <text x="342" y="76" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Clean Architecture</text>
+  <text x="342" y="101" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Node.js • Express • TypeScript</text>
+  <text x="342" y="121" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#64748B">PHP MVC • JWT Security</text>
+
+  <!-- Stage 3 -->
+  <rect x="620" y="18" width="256" height="120" rx="14" fill="url(#cardBg)" stroke="#C084FC" stroke-width="1.5" stroke-opacity="0.45">
+    <animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="642" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C084FC" letter-spacing="0.8">03 • DATABASE &amp; ORM</text>
+  <text x="642" y="76" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Data Modeling &amp; ERD</text>
+  <text x="642" y="101" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#94A3B8">PostgreSQL • Prisma ORM</text>
+  <text x="642" y="121" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#64748B">MySQL • MongoDB (Mongoose)</text>
+
+  <!-- Stage 4 -->
+  <rect x="920" y="18" width="260" height="120" rx="14" fill="url(#cardBg)" stroke="#34D399" stroke-width="1.5" stroke-opacity="0.45">
+    <animate attributeName="stroke-opacity" values="0.3;1;0.3" dur="3.2s" begin="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="942" y="48" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="0.8">04 • AI, TESTING &amp; DEPLOY</text>
+  <text x="942" y="76" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Production Readiness</text>
+  <text x="942" y="101" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Gemini AI • 42+ E2E Tests</text>
+  <text x="942" y="121" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="12.5" fill="#64748B">Git Workflow • Vercel • Render</text>
+</svg>
