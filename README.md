@@ -53,6 +53,14 @@
 
 ---
 
+### ⚡ Full-stack Engineering Workflow
+
+<div align="center">
+  <img src="./workflow.svg" width="100%" alt="Full-stack Engineering Workflow" />
+</div>
+
+---
+
 ### 🚀 Featured Projects
 
 | Project | Stack | Key Highlights | Links |
@@ -62,3 +70,9 @@
 | **AgriGreen Marketplace** | `PHP MVC` `MySQL` `JavaScript` `Gemini AI` | Multi-vendor agricultural e-commerce platform with storefronts, inventory management, AI assistant & live chat (*Team Leader*). | [Live Demo](https://otakuminihub.io.vn/) |
 | **3D Developer Portfolio** | `HTML5` `CSS3` `JavaScript` `Three.js` | Dark glassmorphism personal portfolio featuring interactive 3D particle parallax and downloadable CV. | [Live Demo](https://portfolio-dang-4fb8.vercel.app/) · [Source Code](https://github.com/sidang29092004/Portfolio) |
 | **Spotife Music UI** | `Angular` `TypeScript` `CSS3` | Mobile-first music streaming web application with typed data models and reactive form validation. | [Live Demo](https://angular-phi-ebon.vercel.app/) · [Source Code](https://github.com/sidang29092004/angular) |
+
+<br />
+
+<div align="center">
+  <img src="./footer.svg" width="100%" alt="Footer" />
+</div>
