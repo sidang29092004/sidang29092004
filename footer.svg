@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" height="100%">
+  <defs>
+    <clipPath id="footClip">
+      <rect width="1200" height="110" rx="16"/>
+    </clipPath>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="110" fill="url(#footBg)"/>
+
+    <path d="M 0,58 Q 150,24 300,58 T 600,58 T 900,58 T 1200,58 T 1500,58 T 1800,58 T 2100,58 T 2400,58 L 2400,120 L 0,120 Z" fill="url(#wave1)">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 0,66 Q 150,96 300,66 T 600,66 T 900,66 T 1200,66 T 1500,66 T 1800,66 T 2100,66 T 2400,66 L 2400,120 L 0,120 Z" fill="url(#wave2)">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="600" y="54" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#F8FAFC">Thanks for visiting! Let's build clean, scalable web products together.</text>
+    <text x="600" y="80" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" fill="#94A3B8">nguyensidangdev@gmail.com   •   portfolio-dang-4fb8.vercel.app</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="108" rx="15" fill="none" stroke="#334155" stroke-width="1.5"/>
+</svg>
