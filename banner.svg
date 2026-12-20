@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="15%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="15%" cy="90%" r="45%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glowCyan)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glowIndigo)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <!-- Status Pill -->
+  <rect x="60" y="46" width="272" height="32" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="80" cy="62" r="5" fill="#10B981"/>
+  <text x="96" y="67" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#A7F3D0" letter-spacing="0.8">OPEN TO WORK • WEB DEVELOPER</text>
+
+  <!-- Name & Role -->
+  <text x="60" y="136" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC">Nguyễn Sĩ Đang</text>
+  <text x="60" y="178" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="20" font-weight="600" fill="url(#accent)">Full-stack Web Developer • Frontend UI, REST API &amp; Databases</text>
+  <text x="60" y="214" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif" font-size="15" font-weight="400" fill="#94A3B8">🎓 FPT Polytechnic HCM (GPA 3.6 / 4.0)   •   📍 Ho Chi Minh City, Vietnam</text>
+
+  <!-- Tech Stack Pills -->
+  <rect x="60" y="242" width="104" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="112" y="262" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#38BDF8">TypeScript</text>
+
+  <rect x="174" y="242" width="124" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="236" y="262" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">React • Angular</text>
+
+  <rect x="308" y="242" width="136" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="376" y="262" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#86EFAC">Node.js • Express</text>
+
+  <rect x="454" y="242" width="94" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="501" y="262" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#C4B5FD">PHP MVC</text>
+
+  <rect x="558" y="242" width="142" height="30" rx="8" fill="#1E293B" stroke="#334155"/>
+  <text x="629" y="262" text-anchor="middle" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="13" font-weight="600" fill="#FDE68A">SQL • MongoDB</text>
+
+  <!-- Right Code Window Card -->
+  <rect x="756" y="42" width="388" height="236" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <rect x="756" y="42" width="388" height="36" rx="14" fill="#1E293B"/>
+  <rect x="756" y="64" width="388" height="14" fill="#1E293B"/>
+  <circle cx="780" cy="60" r="5.5" fill="#EF4444"/>
+  <circle cx="798" cy="60" r="5.5" fill="#F59E0B"/>
+  <circle cx="816" cy="60" r="5.5" fill="#10B981"/>
+  <text x="950" y="64" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#94A3B8">profile.ts</text>
+
+  <text x="780" y="106" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#C084FC">const <tspan fill="#38BDF8">developer</tspan><tspan fill="#E2E8F0"> = {</tspan></text>
+  <text x="798" y="132" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#94A3B8">name: <tspan fill="#86EFAC">"Nguyễn Sĩ Đang"</tspan>,</text>
+  <text x="798" y="158" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#94A3B8">focus: <tspan fill="#86EFAC">"Full-stack Web"</tspan>,</text>
+  <text x="798" y="184" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#94A3B8">gpa: <tspan fill="#FDE68A">3.6</tspan><tspan fill="#64748B"> // scale 4.0</tspan>,</text>
+  <text x="798" y="210" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#94A3B8">mindset: <tspan fill="#86EFAC">"Clean API &amp; UX"</tspan>,</text>
+  <text x="798" y="236" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#94A3B8">readyFor: <tspan fill="#38BDF8">["Intern", "Fresher"]</tspan></text>
+  <text x="780" y="260" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#E2E8F0">};</text>
+</svg>
